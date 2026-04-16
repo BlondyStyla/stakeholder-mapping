@@ -48,7 +48,4 @@ The stakeholder mapping highlights the importance of collaboration between resid
 
 ---
 
-## 🔗 Submission Note
 
-* Diagram created using PowerPoint
-* File exported as image and included in report
